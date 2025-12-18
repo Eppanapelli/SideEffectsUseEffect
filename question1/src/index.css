@@ -1,0 +1,9 @@
+div{
+  border: 2px solid black;
+  text-align: center;
+  padding: 5px;
+  background-color: rgb(7, 7, 7);
+}
+h2,p{
+  color: white;
+}
